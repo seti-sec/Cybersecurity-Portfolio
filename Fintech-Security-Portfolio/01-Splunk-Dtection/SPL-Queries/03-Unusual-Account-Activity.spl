@@ -1,1 +1,11 @@
-
+index=fintech sourcetype=financial_transaction
+status="success"
+| bin _time span=5m
+| stats count AS transaction_count
+        sum(amount) AS total_amount
+        dc(transaction_id) AS unique_transactions
+        values(transaction_type) AS transaction_types
+        BY account_id _time
+| where transaction_count >= 5
+| sort - transaction_count
+| table _time account_id transaction_count total_amount unique_transactions transaction_types
