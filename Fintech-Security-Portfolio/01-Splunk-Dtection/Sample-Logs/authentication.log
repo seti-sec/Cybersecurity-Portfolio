@@ -10,3 +10,9 @@
 {"_time":"2026-12-20T10:00:00","src_ip":"198.51.100.20","user":"user01","status":"success"}
 {"_time":"2026-12-20T10:10:00","src_ip":"192.0.2.30","user":"user02","status":"success"}
 
+{"_time":"2026-12-20T10:00:00","account_id":"ACC1001","transaction_id":"TX001","amount":100,"transaction_type":"transfer","status":"success"}
+{"_time":"2026-12-20T10:00:30","account_id":"ACC1001","transaction_id":"TX002","amount":150,"transaction_type":"transfer","status":"success"}
+{"_time":"2026-12-20T10:01:00","account_id":"ACC1001","transaction_id":"TX003","amount":200,"transaction_type":"payment","status":"success"}
+{"_time":"2026-12-20T10:01:30","account_id":"ACC1001","transaction_id":"TX004","amount":50,"transaction_type":"payment","status":"success"}
+{"_time":"2026-12-20T10:02:00","account_id":"ACC1001","transaction_id":"TX005","amount":300,"transaction_type":"transfer","status":"success"}
+{"_time":"2026-12-20T10:03:00","account_id":"ACC2002","transaction_id":"TX006","amount":25,"transaction_type":"payment","status":"success"}
