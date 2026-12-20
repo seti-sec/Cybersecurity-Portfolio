@@ -1,1 +1,22 @@
-
+title: Multiple Failed Authentication Attempts
+id: 7f3b2c91-6a84-4d52-9e10-8a5c7b1d3f20
+status: experimental
+description: Detects repeated failed authentication attempts from a single source IP within a short time window.
+author: Fintech Security Portfolio
+date: 2026-12-21
+logsource:
+    category: authentication
+    product: windows
+detection:
+    selection:
+        EventID: 4625
+    timeframe: 5m
+    condition: selection | count() by IpAddress >= 5
+falsepositives:
+    - Users entering incorrect passwords
+    - Misconfigured authentication services
+    - Legitimate automated authentication processes
+level: medium
+tags:
+    - attack.credential_access
+    - attack.t1110
