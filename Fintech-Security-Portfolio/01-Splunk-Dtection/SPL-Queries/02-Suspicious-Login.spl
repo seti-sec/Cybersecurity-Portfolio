@@ -1,1 +1,14 @@
-
+index=fintech sourcetype=authentication
+status="success"
+| eval login_time=_time
+| eventstats values(src_ip) AS known_ips BY user
+| eval ip_status=if(mvcount(mvfilter(known_ips=src_ip))>1,"Known IP","Review IP")
+| stats count AS successful_logins
+        values(src_ip) AS source_ips
+        values(ip_status) AS ip_status
+        min(login_time) AS first_seen
+        max(login_time) AS last_seen
+        BY user
+| where ip_status="Review IP"
+| convert ctime(first_seen) ctime(last_seen)
+| table user source_ips successful_logins ip_status first_seen last_seen
