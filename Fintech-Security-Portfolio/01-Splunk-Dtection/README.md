@@ -40,3 +40,37 @@ Recommended Investigation
 Disclaimer
 
 This project uses simulated security scenarios for educational and portfolio purposes.
+
+Detection 02: Suspicious Login Detection
+
+Objective
+
+Identify successful authentication events from unfamiliar source IP addresses.
+
+Security Context
+
+In fintech environments, unusual login locations and unfamiliar network sources may indicate compromised user credentials or unauthorized account access.
+
+Detection Signals
+
+* New source IP addresses.
+* Unusual authentication patterns.
+* Successful logins requiring additional investigation.
+
+Investigation Recommendations
+
+* Review the user’s historical authentication records.
+* Verify whether the login was legitimate.
+* Check for related failed authentication attempts.
+* Apply additional authentication verification when appropriate.
+
+False Positive Considerations
+
+* VPN usage.
+* Mobile network changes.
+* Corporate network changes.
+* Legitimate travel.
+
+Disclaimer
+
+Educational detection scenario using synthetic authentication data.
