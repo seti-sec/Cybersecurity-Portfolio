@@ -1,111 +1,153 @@
-Splunk Brute Force Detection
+Fintech Security Detection Engineering
 
-Project Overview
+Splunk SPL Queries | Sigma Rules | Authentication Monitoring | Financial Security
 
-This project demonstrates a Splunk-based security detection rule designed to identify potential brute-force login activity in a fintech environment.
+⸻
 
-Objective
+1. Project Overview
 
-Detect multiple failed authentication attempts originating from the same IP address within a five-minute time window.
+This repository demonstrates practical Security Information and Event Management (SIEM) detection engineering skills with a focus on fintech and financial services environments.
 
-Detection Logic
+The project includes custom Splunk Search Processing Language (SPL) queries, Sigma detection rules, synthetic authentication logs, and financial transaction monitoring scenarios.
 
-* Data Source: Authentication Logs
-* SIEM Platform: Splunk
-* Detection Window: 5 Minutes
-* Threshold: 5 Failed Login Attempts
-* Detection Type: Brute Force Behavior
+The primary objective is to demonstrate the ability to identify suspicious authentication patterns, investigate unusual account behavior, and support security monitoring operations in financial environments.
 
-SPL Query
+2. Objectives
 
-See: SPL-Queries/01-Brute-Force-Detection.spl
+* Detect potential brute-force authentication attempts.
+* Identify suspicious login activities.
+* Monitor unusual financial account behavior.
+* Develop reusable SIEM detection queries.
+* Apply Sigma detection rule concepts.
+* Support security investigation and incident response workflows.
+* Understand false-positive scenarios in financial security monitoring.
 
-Security Value
+3. Repository Structure
 
-This detection helps security teams identify suspicious authentication patterns and investigate potential account compromise attempts.
+01-Splunk-Detection/
+│
+├── SPL-Queries/
+│   ├── 01-Brute-Force-Detection.spl
+│   ├── 02-Suspicious-Login.spl
+│   └── 03-Unusual-Account-Activity.spl
+│
+├── Sigma-Rules/
+│   └── brute-force-login.yml
+│
+├── Sample-Logs/
+│   └── authentication.log
+│
+└── README.md
 
-False Positive Considerations
+4. Detection Use Cases
 
-* Legitimate users entering incorrect passwords.
-* Misconfigured applications.
-* Automated authentication services.
+Detection 01: Brute Force Detection
 
-Recommended Investigation
+Objective:
 
-* Review the source IP address.
-* Identify targeted user accounts.
-* Check for successful logins following failed attempts.
-* Escalate suspicious activity according to the incident response process.
+Identify repeated failed authentication attempts originating from the same source IP address.
 
-Disclaimer
+Detection Logic:
 
-This project uses simulated security scenarios for educational and portfolio purposes.
+* Monitor failed authentication events.
+* Group events into five-minute windows.
+* Identify source IPs with five or more failed attempts.
+* Identify potentially targeted user accounts.
+
+Technology: Splunk SPL
+
+File: SPL-Queries/01-Brute-Force-Detection.spl
+
+Security Value:
+
+Helps SOC analysts identify potential credential-guessing activity and investigate suspicious authentication behavior.
+
+False Positive Considerations:
+
+* Users entering incorrect passwords.
+* Misconfigured authentication services.
+* Legitimate automated authentication processes.
+
+⸻
 
 Detection 02: Suspicious Login Detection
 
-Objective
+Objective:
 
 Identify successful authentication events from unfamiliar source IP addresses.
 
-Security Context
+Detection Logic:
 
-In fintech environments, unusual login locations and unfamiliar network sources may indicate compromised user credentials or unauthorized account access.
+* Review successful login events.
+* Compare login activity with historical user behavior.
+* Identify unfamiliar source IP addresses.
+* Flag suspicious authentication events for investigation.
 
-Detection Signals
+Technology: Splunk SPL
 
-* New source IP addresses.
-* Unusual authentication patterns.
-* Successful logins requiring additional investigation.
+File: SPL-Queries/02-Suspicious-Login.spl
 
-Investigation Recommendations
+Security Value:
 
-* Review the user’s historical authentication records.
-* Verify whether the login was legitimate.
-* Check for related failed authentication attempts.
-* Apply additional authentication verification when appropriate.
+Helps identify potentially compromised user accounts and unauthorized access attempts.
 
-False Positive Considerations
+False Positive Considerations:
 
 * VPN usage.
 * Mobile network changes.
 * Corporate network changes.
-* Legitimate travel.
+* Legitimate user travel.
 
-Disclaimer
-
-Educational detection scenario using synthetic authentication data.
+⸻
 
 Detection 03: Unusual Account Activity
 
-Objective
+Objective:
 
-Identify unusual transaction frequency associated with financial accounts.
+Identify unusual financial transaction frequency associated with customer accounts.
 
-Detection Logic
+Detection Logic:
 
-Monitor successful financial transactions and aggregate transaction activity within five-minute time windows.
+* Monitor successful financial transactions.
+* Aggregate transactions within five-minute windows.
+* Identify accounts with five or more transactions.
+* Review transaction frequency and total transaction amounts.
 
-Detection Threshold
+Technology: Splunk SPL
 
-Five or more successful transactions within five minutes.
+File: SPL-Queries/03-Unusual-Account-Activity.spl
 
-Security Value
+Security Value:
 
-This detection can help financial security teams identify unusual account behavior that may require fraud investigation.
+Supports financial security monitoring by identifying unusual transaction patterns that may require fraud investigation.
 
-Investigation Recommendations
-
-* Review the transaction history.
-* Verify whether the activity matches the account’s normal behavior.
-* Review transaction types and amounts.
-* Escalate suspicious activity to the appropriate fraud or security team.
-
-False Positive Considerations
+False Positive Considerations:
 
 * Legitimate bulk payments.
 * Automated recurring transactions.
-* Business accounts with high transaction volumes.
+* High-volume business accounts.
 
-Disclaimer
+⸻
 
-All transaction records are synthetic and created for educational portfolio purposes.
+5. Sigma Detection Rules
+
+Brute Force Authentication Rule
+
+File: Sigma-Rules/brute-force-login.yml
+
+This rule demonstrates the use of Sigma for identifying repeated failed Windows authentication events.
+
+Key Components:
+
+* Windows Authentication Event ID 4625.
+* Five-minute detection timeframe.
+* Repeated failed authentication attempts.
+* MITRE ATT&CK mapping: T1110 – Brute Force.
+* False-positive considerations.
+
+Sigma rules provide a platform-independent detection format that can be adapted to supported SIEM backends.
+
+6. MITRE ATT&CK Mapping
+
+Detection	MITRE ATT&CK Technique
+Brute Force Detection	T11
