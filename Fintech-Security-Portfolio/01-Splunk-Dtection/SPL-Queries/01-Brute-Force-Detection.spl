@@ -1,1 +1,10 @@
-
+index=fintech sourcetype=authentication
+status="failed"
+| bin _time span=5m
+| stats count AS failed_attempts
+        dc(user) AS targeted_accounts
+        values(user) AS usernames
+        BY src_ip _time
+| where failed_attempts >= 5
+| sort - failed_attempts
+| table _time src_ip failed_attempts targeted_accounts usernames
