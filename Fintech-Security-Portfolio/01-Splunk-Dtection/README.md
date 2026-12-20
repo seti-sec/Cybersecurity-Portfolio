@@ -74,3 +74,38 @@ False Positive Considerations
 Disclaimer
 
 Educational detection scenario using synthetic authentication data.
+
+Detection 03: Unusual Account Activity
+
+Objective
+
+Identify unusual transaction frequency associated with financial accounts.
+
+Detection Logic
+
+Monitor successful financial transactions and aggregate transaction activity within five-minute time windows.
+
+Detection Threshold
+
+Five or more successful transactions within five minutes.
+
+Security Value
+
+This detection can help financial security teams identify unusual account behavior that may require fraud investigation.
+
+Investigation Recommendations
+
+* Review the transaction history.
+* Verify whether the activity matches the account’s normal behavior.
+* Review transaction types and amounts.
+* Escalate suspicious activity to the appropriate fraud or security team.
+
+False Positive Considerations
+
+* Legitimate bulk payments.
+* Automated recurring transactions.
+* Business accounts with high transaction volumes.
+
+Disclaimer
+
+All transaction records are synthetic and created for educational portfolio purposes.
