@@ -1,1 +1,11 @@
-
+timestamp,username,source_ip,event_type,status,location,device
+2026-12-18 09:00:12,user_104,192.0.2.45,login,success,London,Windows
+2026-12-18 09:02:10,user_104,198.51.100.23,login,failure,Unknown,Windows
+2026-12-18 09:02:18,user_104,198.51.100.23,login,failure,Unknown,Windows
+2026-12-18 09:02:25,user_104,198.51.100.23,login,failure,Unknown,Windows
+2026-12-18 09:02:33,user_104,198.51.100.23,login,failure,Unknown,Windows
+2026-12-18 09:02:41,user_104,198.51.100.23,login,failure,Unknown,Windows
+2026-12-18 09:03:02,user_104,198.51.100.23,login,success,Unknown,Windows
+2026-12-18 09:04:15,user_104,198.51.100.23,password_change,success,Unknown,Windows
+2026-12-18 09:05:30,user_104,198.51.100.23,account_access,success,Unknown,Windows
+2026-12-18 09:10:00,user_104,192.0.2.45,login,success,London,Windows
