@@ -1,1 +1,3 @@
-
+timestamp,sender,recipient,subject,source_ip,spf_result,dkim_result,dmarc_result,attachment
+2026-12-19 08:42:10,security-alert@fintech-example.net,employee_104@fintech-example.com,Important: Verify Your Account,198.51.100.77,fail,fail,fail,none
+2026-12-19 08:42:10,security-alert@fintech-example.net,employee_104@fintech-example.com,Important: Verify Your Account,198.51.100.77,fail,fail,fail,none
