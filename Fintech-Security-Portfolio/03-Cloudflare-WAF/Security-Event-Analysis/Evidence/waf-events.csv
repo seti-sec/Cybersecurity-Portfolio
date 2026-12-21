@@ -1,1 +1,12 @@
-
+timestamp,source_ip,method,host,uri,status_code,action,rule_category,country
+2026-12-20 10:00:12,192.0.2.45,GET,fintech-example.com,/login,200,allow,normal,GB
+2026-12-20 10:01:10,198.51.100.23,POST,fintech-example.com,/login,403,block,rate_limit,US
+2026-12-20 10:01:15,198.51.100.23,POST,fintech-example.com,/login,403,block,rate_limit,US
+2026-12-20 10:01:20,198.51.100.23,POST,fintech-example.com,/login,403,block,rate_limit,US
+2026-12-20 10:02:05,203.0.113.55,GET,fintech-example.com,/api/account,403,block,suspicious_request,DE
+2026-12-20 10:03:12,203.0.113.55,GET,fintech-example.com,/api/account,403,block,managed_rule,DE
+2026-12-20 10:04:30,192.0.2.88,POST,fintech-example.com,/api/payment,200,allow,normal,GB
+2026-12-20 10:05:10,198.51.100.90,GET,fintech-example.com,/search,403,block,managed_rule,FR
+2026-12-20 10:06:20,203.0.113.77,GET,fintech-example.com,/login,200,challenge,bot_detection,NL
+2026-12-20 10:07:45,192.0.2.45,GET,fintech-example.com,/dashboard,200,allow,normal,GB
+2026-12-20 10:08:10,203.0.113.77,GET,fintech-example.com,/login,200,allow,challenge_passed,NL
