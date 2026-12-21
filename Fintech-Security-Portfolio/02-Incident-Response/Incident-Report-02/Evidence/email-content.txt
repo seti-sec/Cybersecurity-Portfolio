@@ -1,1 +1,25 @@
+Subject: Important: Verify Your Account
 
+From: security-alert@fintech-example.net
+
+To: employee_104@fintech-example.com
+
+Date: 2026-12-19 08:42:10
+
+Email Body:
+
+Dear Employee,
+
+We have detected unusual activity associated with your corporate account.
+
+To prevent temporary account restrictions, please complete the required account verification process.
+
+Your account may be temporarily restricted if verification is not completed.
+
+Please contact your IT Security Department if you have any questions.
+
+Regards,
+
+Corporate Security Notification Team
+
+[SIMULATED SUSPICIOUS LINK REMOVED]
