@@ -14,7 +14,7 @@ Authentication Security Incident
 
 Severity
 
-Medium (Initial Assessment)
+High (Revised Assessment)
 
 Environment
 
