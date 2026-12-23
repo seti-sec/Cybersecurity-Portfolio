@@ -102,6 +102,28 @@ Role-oriented	Context-aware
 Easier to manage initially	More flexible policy evaluation
 Suitable for structured permissions	Suitable for dynamic access decisions
 
+## 5. ABAC vs RBAC
+
+### RBAC (Role-Based Access Control)
+
+- Access is based on predefined user roles.
+- Permissions are assigned to roles.
+- Easier to manage in structured environments.
+- Suitable for organizations with clearly defined job responsibilities.
+
+### ABAC (Attribute-Based Access Control)
+
+- Access is based on multiple attributes.
+- Evaluates user, resource, action, and environmental conditions.
+- Supports dynamic access decisions.
+- Suitable for complex fintech environments.
+
+### Key Difference
+
+RBAC focuses on WHO the user is based on their role.
+
+ABAC evaluates WHO is requesting access, WHAT resource is requested, WHICH action is performed, and UNDER WHAT conditions.
+
 6. Security Benefits
 
 * Context-aware access decisions.
