@@ -1,1 +1,13 @@
-
+ISO_Control,NIST_CSF_2.0,NIST_800_53,Security_Objective,Implementation_Status
+A.5.15,PR.AA,AC-3,Access Control,Implemented
+A.5.16,PR.AA,AC-2,Identity Management,Implemented
+A.5.18,PR.AA,AC-6,Access Rights,Partially Implemented
+A.8.15,DE.CM,AU-2,Security Logging,Implemented
+A.8.16,DE.CM,SI-4,Continuous Monitoring,Partially Implemented
+A.5.24,RS.MA,IR-8,Incident Response Planning,Implemented
+A.5.25,RS.AN,IR-4,Incident Analysis,Implemented
+A.5.26,RS.MI,IR-4,Incident Handling,Implemented
+A.8.8,ID.RA,SI-2,Vulnerability Management,Partially Implemented
+A.8.9,PR.PS,CM-6,Configuration Management,Implemented
+A.8.24,PR.DS,SC-8,Data Encryption,Implemented
+A.8.13,RC.RP,CP-9,Information Backup,Implemented
