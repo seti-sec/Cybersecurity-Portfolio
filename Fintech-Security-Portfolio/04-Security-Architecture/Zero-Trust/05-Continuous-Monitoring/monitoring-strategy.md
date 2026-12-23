@@ -104,6 +104,28 @@ Unexpected privilege change	Privilege abuse	Review permissions
 Unusual database access	Data exposure	Investigate access activity
 Suspicious internal traffic	Lateral movement	Review segmentation policies
 
+## 6. Example Security Events
+
+### Event 1: Multiple Failed Logins
+Risk: Credential Attack
+Action: Investigate and apply authentication controls.
+
+### Event 2: Login from Unusual Location
+Risk: Account Compromise
+Action: Perform additional identity verification.
+
+### Event 3: Unexpected Privilege Change
+Risk: Privilege Abuse
+Action: Review user permissions.
+
+### Event 4: Unusual Database Access
+Risk: Data Exposure
+Action: Investigate database access activity.
+
+### Event 5: Suspicious Internal Traffic
+Risk: Lateral Movement
+Action: Review network segmentation policies.
+
 7. SIEM Integration
 
 A SIEM platform can collect logs from:
